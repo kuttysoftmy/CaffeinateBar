@@ -15,12 +15,22 @@ A lightweight, native macOS Menu Bar wrapper around `/usr/bin/caffeinate` (defau
 - **Process Safety**: Launches `/usr/bin/caffeinate` with `-w <app_pid>` so macOS cleans up the assertion automatically if the app exits unexpectedly, and terminates cleanly on quit.
 - **Launch Preferences**: Toggle *Activate on App Launch* and *Launch at Login* (`SMAppService`).
 
+## Download (macOS Universal: Apple Silicon & Intel)
+
+Download `CaffeinateBar-1.0.0-macOS.dmg` (or `.zip`) from [Releases](https://github.com/kuttysoftmy/CaffeinateBar/releases), drag `CaffeinateBar.app` into **Applications**, and launch it.
+
+> **Note for Gatekeeper (ad-hoc signed build)**: If macOS says the app cannot be opened because it is from an unidentified developer, run:
+> ```bash
+> xattr -cr /Applications/CaffeinateBar.app
+> ```
+> or Control-click `CaffeinateBar.app` → **Open**.
+
 ## Requirements
 
 - macOS 13.0 (Ventura) or later
-- Swift 6 toolchain (Xcode or Xcode Command Line Tools)
+- Swift 6 toolchain (Xcode or Xcode Command Line Tools, when building from source)
 
-## Build & Install
+## Build from Source
 
 ```bash
 chmod +x scripts/build-app.sh
