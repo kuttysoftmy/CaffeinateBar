@@ -1,0 +1,5 @@
+# Runtime: none -- the app uses only the Python standard library.
+# Build-only (used by build.ps1 inside .venv-build):
+pyinstaller>=6
+# Icon regeneration only (tools/generate_icons.py):
+# Pillow>=10

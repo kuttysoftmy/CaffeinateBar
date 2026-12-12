@@ -4,3 +4,10 @@ build/
 .swiftpm/
 *.xcodeproj
 DerivedData/
+# Windows port
+__pycache__/
+windows/dist/
+windows/build/
+windows/.venv-build/
+windows/CaffeinateBar-windows.zip
+windows/*.spec

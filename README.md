@@ -44,3 +44,12 @@ open /Applications/CaffeinateBar.app
 ```bash
 swift test
 ```
+
+## Windows
+
+A Windows 10/11 port lives in [`windows/`](windows/README.md): a system-tray
+app that holds a Win32 `SetThreadExecutionState` assertion instead of
+shelling out to `caffeinate`. It runs from source with stock Python 3.10+
+(stdlib only, `windows\run.ps1`) or as a single-file `CaffeinateBar.exe`
+(`windows\build.ps1`). See [`windows/README.md`](windows/README.md) for
+details.
