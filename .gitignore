@@ -11,3 +11,5 @@ windows/build/
 windows/.venv-build/
 windows/CaffeinateBar-windows.zip
 windows/*.spec
+# Linux port build output (linux/tools/build-release.sh)
+CaffeinateBar-*-linux.tar.gz
